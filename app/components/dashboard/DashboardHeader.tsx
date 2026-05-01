@@ -32,9 +32,10 @@ export default function DashboardHeader({
         variant="outlined"
         sx={{
           px: 0.5,
-          borderColor: "rgba(78, 93, 216, 0.2)",
-          backgroundColor: "rgba(255, 255, 255, 0.78)",
-          boxShadow: "0 12px 30px rgba(15, 23, 42, 0.05)",
+          color: "#44a1f2",
+          borderColor: "#44a1f2",
+          // backgroundColor: "#44a1f2",
+          boxShadow: "#44a1f2",
         }}
       />
     </Stack>
